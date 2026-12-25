@@ -3,40 +3,111 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Launcher for Seniors for Android</title>
+  <title>BigTap Launcher for Seniors for Android</title>
+  <link rel="icon" type="image/webp" href="icon.webp">
   <link rel="canonical" href="https://vtm1601.github.io/launcher-for-seniors/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
     <div class="wrap bar">
-      <h1 class="brand"><span class="mark" aria-hidden="true"></span>Launcher for Seniors</h1>
+      <h1 class="brand">
+        <img class="app-icon app-icon-lg" src="icon.webp" alt="BigTap Launcher for Seniors icon" width="64" height="64">
+        <span>BigTap Launcher for Seniors</span>
+      </h1>
       <a class="language" href="#vi" lang="vi">Tiếng Việt</a>
     </div>
   </header>
-  <main class="wrap">
-    <p class="lead">An Android home screen with six large buttons for Phone, Messages, Camera, Gallery, All Apps and Settings.</p>
-    <p>Press and hold a button to learn what it does. In Settings, choose the text size and colors you find easiest to read. You can hide apps you rarely use and show them again at any time.</p>
-    <p>Available in English and Vietnamese. No account, ads or internet connection needed to use the launcher.</p>
 
-    <nav class="directory" aria-label="Privacy and terms">
-      <section>
-        <h2>English</h2>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-      </section>
-      <section id="vi" lang="vi" tabindex="-1">
-        <h2>Tiếng Việt</h2>
-        <a href="privacy-vi.html" hreflang="vi">Chính sách quyền riêng tư</a>
-        <a href="terms-vi.html" hreflang="vi">Điều khoản sử dụng</a>
-      </section>
-    </nav>
+  <main class="wrap">
+    <section class="card" id="en" lang="en" tabindex="-1">
+      <h2>English</h2>
+      <p class="lead">An Android home screen designed for older adults, with six large tiles, big phone numbers, and clear steps before every call.</p>
+
+      <ul class="feature-grid">
+        <li>
+          <strong>Six large home tiles</strong>
+          Phone, Messages, Camera, Gallery, Emergency SOS, and Apps. Press and hold any tile to read what it does.
+        </li>
+        <li>
+          <strong>Family calls with photos</strong>
+          Pin up to four close contacts with large photos and a Call now button under Phone, plus a full saved list. The app always shows the name and number to confirm before calling.
+        </li>
+        <li>
+          <strong>Large number pad</strong>
+          Oversized keys for dialing new numbers. If a number matches a saved family contact, their name appears right away.
+        </li>
+        <li>
+          <strong>Easy messaging</strong>
+          Pick a ready-made reply or tap to speak. Your phone’s Messages app opens with the text filled in so you tap send yourself. Opens Zalo for that contact when Zalo is installed.
+        </li>
+        <li>
+          <strong>SOS with 5-second countdown</strong>
+          Counts down 5 seconds, then calls your chosen family contact unless you tap Cancel. Also includes a button that opens the dialer with your local emergency number. SOS is not an emergency service.
+        </li>
+        <li>
+          <strong>Flashlight and paginated apps</strong>
+          Turn the flashlight on or off and change text size on the first page of Apps. Browse apps page by page, search by name, and hide apps you rarely use.
+        </li>
+      </ul>
+
+      <p><strong>Comfortable to read:</strong> Choose from three text sizes (Large, Extra large, Huge) and three color themes (Light, Dark, Yellow/Black), plus optional edge space and gentle tap vibration.</p>
+      <p class="note"><strong>Private by design:</strong> No ads, no account, and no <code>INTERNET</code> permission. The launcher requests only <code>CALL_PHONE</code> (optional — if refused, it opens the phone dialer instead) and <code>ACCESS_NETWORK_STATE</code>. It never reads your SMS, call history, or address book.</p>
+
+      <div class="actions">
+        <a class="button-link" href="privacy.html">Privacy Policy</a>
+        <a class="button-link" href="terms.html">Terms of Use</a>
+      </div>
+    </section>
+
+    <section class="card" id="vi" lang="vi" tabindex="-1">
+      <h2>Tiếng Việt</h2>
+      <p class="lead">Màn hình chính Android dành cho người lớn tuổi, gồm sáu ô lớn dễ bấm, số điện thoại to và luôn hỏi lại trước khi gọi.</p>
+
+      <ul class="feature-grid">
+        <li>
+          <strong>Sáu ô lớn trên trang chủ</strong>
+          Điện thoại, Tin nhắn, Máy ảnh, Thư viện, Khẩn cấp SOS và Ứng dụng. Nhấn giữ bất kỳ ô nào để xem giải thích.
+        </li>
+        <li>
+          <strong>Gọi người thân có ảnh</strong>
+          Hiện bốn người gọi thường xuyên với ảnh và nút Gọi ngay trong mục Điện thoại, kèm danh sách người thân đã lưu. Trước mỗi cuộc gọi đều hiện tên và số để xác nhận lại.
+        </li>
+        <li>
+          <strong>Bàn phím số to</strong>
+          Phím bấm lớn, số rõ ràng để bấm số mới. Nếu trùng số người thân đã lưu, tên người đó hiện ngay trên màn hình.
+        </li>
+        <li>
+          <strong>Nhắn tin đơn giản</strong>
+          Chọn câu trả lời có sẵn hoặc bấm để nói thành chữ. Ứng dụng Tin nhắn của máy mở ra với nội dung đã điền sẵn, người dùng tự bấm gửi ở đó. Nếu máy có Zalo, có thêm nút mở Zalo của người thân.
+        </li>
+        <li>
+          <strong>SOS đếm ngược 5 giây</strong>
+          Đếm ngược 5 giây rồi gọi người thân đã chọn, bấm Huỷ nếu chạm nhầm. Bên dưới có nút mở sẵn màn hình quay số với số khẩn cấp theo vùng. SOS không phải dịch vụ cấp cứu.
+        </li>
+        <li>
+          <strong>Đèn pin và ngăn ứng dụng theo trang</strong>
+          Bật tắt đèn pin và đổi cỡ chữ ngay trang đầu mục Ứng dụng. Xem ứng dụng theo từng trang, tìm theo tên không dấu và ẩn bớt ứng dụng ít dùng.
+        </li>
+      </ul>
+
+      <p><strong>Dễ nhìn, dễ thao tác:</strong> Có ba cỡ chữ (Lớn, Rất lớn, Cực lớn) và ba chế độ màu (Sáng, Tối, Vàng đen), cùng tuỳ chọn chừa mép chống chạm nhầm và rung khi bấm.</p>
+      <p class="note"><strong>Riêng tư trên máy:</strong> Không quảng cáo, không tài khoản, không có quyền <code>INTERNET</code>. Ứng dụng chỉ xin quyền gọi điện <code>CALL_PHONE</code> (nếu từ chối vẫn mở bàn phím quay số của máy) và <code>ACCESS_NETWORK_STATE</code>. Không đọc tin nhắn SMS, nhật ký cuộc gọi hay danh bạ máy.</p>
+
+      <div class="actions">
+        <a class="button-link" href="privacy-vi.html" hreflang="vi">Chính sách quyền riêng tư</a>
+        <a class="button-link" href="terms-vi.html" hreflang="vi">Điều khoản sử dụng</a>
+      </div>
+    </section>
   </main>
-  <footer class="wrap">
-    <h2>Contact</h2>
-    <p>MANH VU TIEN<br>
-      <a href="mailto:vutienmanh2001@gmail.com">vutienmanh2001@gmail.com</a>
-    </p>
+
+  <footer>
+    <div class="wrap">
+      <h2>Contact / Liên hệ</h2>
+      <p>MANH VU TIEN<br>
+        <a href="mailto:vutienmanh2001@gmail.com">vutienmanh2001@gmail.com</a>
+      </p>
+    </div>
   </footer>
 </body>
 </html>

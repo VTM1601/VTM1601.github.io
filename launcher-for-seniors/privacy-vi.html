@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chính sách quyền riêng tư | Launcher for Seniors</title>
+  <title>Chính sách quyền riêng tư | BigTap Launcher for Seniors</title>
+  <link rel="icon" type="image/webp" href="icon.webp">
   <link rel="canonical" href="https://vtm1601.github.io/launcher-for-seniors/privacy-vi.html">
   <link rel="alternate" hreflang="en" href="https://vtm1601.github.io/launcher-for-seniors/privacy.html">
   <link rel="alternate" hreflang="vi" href="https://vtm1601.github.io/launcher-for-seniors/privacy-vi.html">
@@ -12,67 +13,91 @@
 <body>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="index.html" lang="en"><span class="mark" aria-hidden="true"></span>Launcher for Seniors</a>
+      <a class="brand" href="index.html#vi" lang="en">
+        <img class="app-icon" src="icon.webp" alt="" width="48" height="48">
+        <span>BigTap Launcher for Seniors</span>
+      </a>
       <a class="language" lang="en" hreflang="en" href="privacy.html">English</a>
     </div>
   </header>
+
   <main class="wrap">
-    <h1>Chính sách quyền riêng tư</h1>
-    <p class="date">Cập nhật ngày <time datetime="2026-12-16">16/12/2026</time></p>
-    <p class="lead">Launcher for Seniors không thu thập, gửi, bán hay chia sẻ dữ liệu của bạn. Ứng dụng không có quyền <code>INTERNET</code>.</p>
-    <p>MANH VU TIEN phát triển ứng dụng màn hình chính Android này (<code>com.simplelife.launcher</code>). Ứng dụng không có tài khoản, quảng cáo, công cụ phân tích hay theo dõi. Nhà phát triển không vận hành máy chủ cho ứng dụng.</p>
+    <article class="card">
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="date">Cập nhật ngày <time datetime="2026-12-25">25/12/2026</time></p>
+      <p class="lead">BigTap Launcher for Seniors không thu thập, gửi, bán hay chia sẻ dữ liệu của bạn. Ứng dụng không có quyền <code>INTERNET</code>.</p>
+      <p>MANH VU TIEN phát triển ứng dụng màn hình chính Android này (<code>com.simplelife.launcher</code>). Ứng dụng không có tài khoản, quảng cáo, công cụ phân tích hay theo dõi. Nhà phát triển không vận hành máy chủ cho ứng dụng.</p>
 
-    <h2>Ứng dụng đọc gì trên điện thoại?</h2>
-    <table>
-      <thead>
-        <tr><th scope="col">Thông tin</th><th scope="col">Mục đích sử dụng</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">Danh sách ứng dụng</th>
-          <td>Màn hình chính dùng <code>&lt;queries&gt;</code> để chỉ tra cứu các ứng dụng có biểu tượng trong ngăn ứng dụng (<code>MAIN/LAUNCHER</code>). Tên, biểu tượng và mã định danh giúp bạn tìm, mở, ẩn hoặc hiện các ứng dụng này. Màn hình chính không yêu cầu quyền <code>QUERY_ALL_PACKAGES</code>.</td>
-        </tr>
-        <tr>
-          <th scope="row">Trạng thái mạng</th>
-          <td>Màn hình chính dùng quyền <code>ACCESS_NETWORK_STATE</code> để hiển thị Wi-Fi, Di động hoặc Không có mạng. Ứng dụng không kết nối Internet để kiểm tra.</td>
-        </tr>
-      </tbody>
-    </table>
-    <p>Màn hình chính chỉ xử lý các thông tin này trên thiết bị của bạn.</p>
-    <p>Điện thoại cũng cung cấp giờ, ngày, mức pin và trạng thái sạc. Việc tìm kiếm diễn ra ngay trên máy. Android có thể khôi phục từ khoá đang nhập khi tạo lại màn hình. Ứng dụng không lưu lịch sử tìm kiếm.</p>
+      <h2>Ứng dụng đọc gì trên điện thoại?</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Thông tin</th><th scope="col">Mục đích sử dụng</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Danh sách ứng dụng</th>
+            <td>Màn hình chính dùng <code>&lt;queries&gt;</code> để chỉ tra cứu các ứng dụng có biểu tượng trong ngăn ứng dụng (<code>MAIN/LAUNCHER</code>). Tên, biểu tượng và mã định danh giúp bạn tìm, mở, ẩn hoặc hiện ứng dụng, và kiểm tra máy có cài Zalo hay không trước khi hiện nút Zalo trên màn hình soạn tin. Ứng dụng không yêu cầu quyền <code>QUERY_ALL_PACKAGES</code>.</td>
+          </tr>
+          <tr>
+            <th scope="row">Trạng thái mạng và sóng</th>
+            <td>Màn hình chính dùng quyền <code>ACCESS_NETWORK_STATE</code> để kiểm tra điện thoại đang dùng Wi-Fi, dữ liệu di động hay không có mạng (ví dụ để TalkBack đọc “Không có mạng” khi không có cột sóng). Ứng dụng cũng đọc số vạch sóng di động, trạng thái SIM và chế độ máy bay từ Android để hiện cột sóng ở đầu trang chủ, không yêu cầu quyền <code>READ_PHONE_STATE</code>. Ứng dụng không kết nối Internet.</td>
+          </tr>
+          <tr>
+            <th scope="row">Người thân bạn chọn</th>
+            <td>Khi bạn bấm Chọn từ danh bạ, trình chọn danh bạ của điện thoại mở ra. Ứng dụng chỉ nhận tên và số của đúng người bạn chọn, không đọc phần còn lại của danh bạ và không yêu cầu quyền <code>READ_CONTACTS</code>. Nếu bạn chọn ảnh cho người đó qua trình chọn ảnh của máy, ứng dụng chỉ nhận đúng tấm ảnh ấy.</td>
+          </tr>
+          <tr>
+            <th scope="row">Gọi điện</th>
+            <td>Quyền <code>CALL_PHONE</code> dùng để gọi khi bạn xác nhận và bấm Gọi, hoặc khi bạn mở SOS và không huỷ trong lúc đếm ngược 5 giây. Bạn có thể từ chối quyền này; khi đó ứng dụng mở màn hình quay số của máy có điền sẵn số để bạn tự bấm gọi. Ứng dụng không nghe, ghi âm hay đọc nhật ký cuộc gọi.</td>
+          </tr>
+          <tr>
+            <th scope="row">Quốc gia của SIM hoặc mạng</th>
+            <td>Ứng dụng đọc mã quốc gia của SIM hoặc mạng di động để hiện đúng số khẩn cấp theo vùng trên màn hình SOS, ví dụ 115 ở Việt Nam hoặc 911 ở Hoa Kỳ. Ứng dụng không đọc vị trí của bạn.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Màn hình chính chỉ xử lý các thông tin này trên thiết bị của bạn.</p>
+      <p>Điện thoại cũng cung cấp giờ, ngày, mức pin và trạng thái sạc. Việc tìm ứng dụng diễn ra ngay trên máy. Android có thể tạm khôi phục từ khoá đang tìm hoặc nội dung tin nhắn đang soạn khi tạo lại màn hình, và cả hai đều bị xoá khi bạn về trang chủ. Ứng dụng không lưu lịch sử tìm kiếm hay lịch sử tin nhắn.</p>
 
-    <h2>Ứng dụng lưu những gì?</h2>
-    <p>Ứng dụng lưu lựa chọn màu, cỡ chữ, viền an toàn và chế độ rung trong vùng lưu trữ riêng của ứng dụng trên Android (<code>SharedPreferences</code>). Nơi này cũng lưu mã định danh của các ứng dụng đã ẩn và tối đa bốn ứng dụng mở gần đây từ Tất cả ứng dụng.</p>
-    <p>Bạn có thể đổi lựa chọn trong Cài đặt. Danh sách gần đây thay đổi khi bạn mở ứng dụng khác. Để xoá toàn bộ cài đặt và danh sách gần đây trên máy, hãy vào Cài đặt Android, chọn Ứng dụng, Launcher for Seniors, Lưu trữ rồi Xoá dữ liệu. Gỡ cài đặt cũng xoá bản lưu trên máy.</p>
-    <p>Tuỳ thiết bị và cài đặt sao lưu, Android có thể sao lưu, chuyển hoặc khôi phục các tuỳ chọn này. Bạn có thể quản lý bản sao lưu hệ thống trong Android. Nhà phát triển không thể truy cập bản sao lưu hay thay đổi dữ liệu trên máy bạn từ xa.</p>
+      <h2>Ứng dụng lưu những gì?</h2>
+      <p>Ứng dụng dùng vùng lưu trữ riêng trên Android (<code>SharedPreferences</code>) để nhớ chế độ màu, cỡ chữ, tuỳ chọn chừa mép, rung khi bấm, mã gói các ứng dụng đã ẩn, tối đa bốn ứng dụng mở gần đây từ mục Ứng dụng và trạng thái đã hiện giải thích quyền gọi điện.</p>
+      <p>Tên, quan hệ, số điện thoại, người nhận SOS và ảnh của những người thân bạn thêm (tối đa 30 người) được lưu trong tệp riêng của ứng dụng trên máy. Ứng dụng loại các tệp này khỏi bản sao lưu và chuyển máy của Android. Bạn có thể sửa hoặc xoá từng người trong Cài đặt, mục Dành cho người cài máy. Hãy hỏi ý người thân trước khi thêm số và ảnh của họ.</p>
+      <p>Bạn có thể đổi lựa chọn trong Cài đặt. Danh sách gần đây thay đổi khi bạn mở ứng dụng khác. Để xoá toàn bộ cài đặt, người thân và danh sách gần đây trên máy, hãy mở Cài đặt Android, vào Ứng dụng, chọn BigTap Launcher for Seniors, Lưu trữ rồi Xoá dữ liệu. Gỡ cài đặt cũng xoá bản lưu trên máy.</p>
+      <p>Tuỳ thiết bị và cài đặt sao lưu, Android có thể sao lưu, chuyển hoặc khôi phục các tuỳ chọn lưu trong <code>SharedPreferences</code>. Bạn có thể quản lý bản sao lưu hệ thống trong Android. Nhà phát triển không thể truy cập bản sao lưu hay thay đổi dữ liệu trên máy bạn từ xa.</p>
 
-    <h2>Ứng dụng khác và trang web này</h2>
-    <p>Các ô Gọi điện, Tin nhắn, Máy ảnh và Thư viện ảnh sẽ mở ứng dụng khác. Màn hình chính không đọc danh bạ, cuộc gọi, tin nhắn hay ảnh của bạn. Mỗi ứng dụng bạn mở có chính sách riêng.</p>
-    <p>Hai liên kết Chính sách quyền riêng tư và Điều khoản sử dụng trong Cài đặt mở trang web này bằng trình duyệt. GitHub Pages lưu trữ trang web này và ghi lại địa chỉ IP của khách truy cập để bảo mật. Nếu bạn gửi email, nhà phát triển dùng địa chỉ và nội dung thư để trả lời yêu cầu của bạn. Vui lòng bỏ qua các chi tiết nhạy cảm.</p>
+      <h2>Ứng dụng khác và trang web này</h2>
+      <p>Đọc tin nhắn, Lịch sử cuộc gọi, Mở danh bạ trên máy, Máy ảnh và Thư viện sẽ mở ứng dụng khác trên điện thoại. Khi bạn gọi, số điện thoại được chuyển cho ứng dụng Điện thoại của máy. Khi bạn soạn tin rồi bấm Gửi, số và nội dung được chuyển cho ứng dụng Tin nhắn của máy để bạn tự bấm gửi ở đó. Khi bạn bấm Xem tin nhắn cũ, số của người đó được chuyển cho ứng dụng Tin nhắn để mở cuộc trò chuyện. Khi bạn bấm Zalo, số của người đó được chuyển cho ứng dụng Zalo. Ứng dụng không giữ lại tin bạn soạn sau khi bạn về trang chủ.</p>
+      <p>Khi bạn bấm Bấm để nói, dịch vụ nhận giọng nói của điện thoại nghe và chuyển lời nói thành chữ. Dịch vụ đó có thể gửi âm thanh qua mạng theo chính sách riêng của nhà cung cấp. Màn hình chính chỉ nhận phần chữ trả về và không yêu cầu quyền ghi âm. Đèn pin dùng điều khiển đèn flash của Android, không yêu cầu quyền máy ảnh và không chụp ảnh.</p>
+      <p>Màn hình chính không đọc tin nhắn SMS, nhật ký cuộc gọi hay thư viện ảnh của bạn. Mỗi ứng dụng bạn mở có chính sách quyền riêng tư riêng.</p>
+      <p>Hai liên kết Chính sách quyền riêng tư và Điều khoản sử dụng trong Cài đặt → Dành cho người cài máy → Chính sách &amp; giấy phép mở trang web này bằng trình duyệt. GitHub Pages lưu trữ trang web này và ghi lại địa chỉ IP của khách truy cập để bảo mật. Nếu bạn gửi email, nhà phát triển chỉ dùng địa chỉ và nội dung thư để trả lời yêu cầu của bạn. Vui lòng không gửi các chi tiết nhạy cảm.</p>
 
-    <h2>Quyền của bạn</h2>
-    <p>Tuỳ nơi cư trú và quy định áp dụng, bạn có thể có các quyền sau.</p>
-    <ul>
-      <li>Tại Việt Nam, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP quy định các quyền như được biết, truy cập, chỉnh sửa, yêu cầu xoá dữ liệu, rút lại sự đồng ý, phản đối và khiếu nại. Nghị định 356 đã thay thế Nghị định 13/2023/NĐ-CP từ ngày 01/01/2026.</li>
-      <li>Theo GDPR của Liên minh châu Âu, bạn có thể yêu cầu truy cập, chỉnh sửa, xoá, hạn chế xử lý hoặc chuyển dữ liệu, phản đối việc xử lý, rút lại sự đồng ý khi áp dụng hoặc khiếu nại với cơ quan giám sát.</li>
-      <li>Theo CCPA của California, bạn có thể yêu cầu được biết, chỉnh sửa hoặc xoá thông tin cá nhân, từ chối việc bán hoặc chia sẻ, hạn chế một số cách sử dụng thông tin nhạy cảm và thực hiện quyền mà không bị phân biệt đối xử.</li>
-    </ul>
-    <p>Để được hỗ trợ hoặc yêu cầu thực hiện quyền, vui lòng gửi email tới địa chỉ bên dưới. Nhà phát triển không giữ bản sao cài đặt hay danh sách ứng dụng của bạn.</p>
+      <h2>Quyền của bạn</h2>
+      <p>Tuỳ nơi cư trú và quy định áp dụng, bạn có thể có các quyền sau:</p>
+      <ul>
+        <li>Theo GDPR của Liên minh châu Âu, bạn có thể yêu cầu truy cập, chỉnh sửa, xoá, hạn chế xử lý hoặc chuyển dữ liệu, phản đối việc xử lý, rút lại sự đồng ý khi áp dụng hoặc khiếu nại với cơ quan giám sát.</li>
+        <li>Theo CCPA của California, bạn có thể yêu cầu được biết, chỉnh sửa hoặc xoá thông tin cá nhân, từ chối việc bán hoặc chia sẻ, hạn chế một số cách sử dụng thông tin nhạy cảm và thực hiện quyền mà không bị phân biệt đối xử.</li>
+        <li>Tại Việt Nam, Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định 356/2025/NĐ-CP quy định các quyền như được biết, truy cập, chỉnh sửa, yêu cầu xoá dữ liệu, rút lại sự đồng ý, phản đối và khiếu nại. Nghị định 356 đã thay thế Nghị định 13/2023/NĐ-CP từ ngày 01/01/2026.</li>
+      </ul>
+      <p>Để được hỗ trợ hoặc yêu cầu thực hiện quyền, vui lòng gửi email tới địa chỉ bên dưới. Nhà phát triển không giữ bản sao cài đặt, danh sách người thân hay danh sách ứng dụng của bạn.</p>
 
-    <h2>Trẻ em và thay đổi chính sách</h2>
-    <p>Ứng dụng được thiết kế cho người lớn tuổi, dành cho người từ 13 tuổi trở lên (13+) và không hướng tới trẻ dưới 13 tuổi. Ứng dụng không thu thập dữ liệu của trẻ em.</p>
-    <p>Khi chính sách thay đổi, nhà phát triển sẽ đăng nội dung mới và ngày cập nhật tại đây.</p>
+      <h2>Trẻ em và thay đổi chính sách</h2>
+      <p>Ứng dụng được thiết kế cho người lớn tuổi, dành cho người từ 13 tuổi trở lên (13+) và không hướng tới trẻ dưới 13 tuổi. Ứng dụng không thu thập dữ liệu của trẻ em.</p>
+      <p>Khi chính sách thay đổi, nhà phát triển sẽ đăng nội dung mới và ngày cập nhật tại đây.</p>
+    </article>
   </main>
-  <footer class="wrap">
-    <h2>Liên hệ</h2>
-    <p>MANH VU TIEN<br>
-      <a href="mailto:vutienmanh2001@gmail.com">vutienmanh2001@gmail.com</a>
-    </p>
-    <nav aria-label="Trang liên quan">
-      <a href="index.html" hreflang="en">Trang chủ (tiếng Anh)</a>
-      <a href="terms-vi.html">Điều khoản sử dụng</a>
-      <a class="language" lang="en" hreflang="en" href="privacy.html">English</a>
-    </nav>
+
+  <footer>
+    <div class="wrap">
+      <h2>Liên hệ</h2>
+      <p>MANH VU TIEN<br>
+        <a href="mailto:vutienmanh2001@gmail.com">vutienmanh2001@gmail.com</a>
+      </p>
+      <nav aria-label="Trang liên quan">
+        <a href="index.html#vi">Trang chủ</a>
+        <a href="terms-vi.html">Điều khoản sử dụng</a>
+        <a class="language" lang="en" hreflang="en" href="privacy.html">English</a>
+      </nav>
+    </div>
   </footer>
 </body>
 </html>
